@@ -1,1 +1,1 @@
-Welcome to the It115-GP-5 wiki!
+Here will go the introduction and a brief content synopsis. 
