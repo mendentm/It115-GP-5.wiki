@@ -1,4 +1,3 @@
-Here will go the introduction and a brief content synopsis. 
-
-[TOC](https://github.com/mendentm/It115-GP-5/wiki/TOC)
+Here we will take you on a brief journey into the exciting topic of Artificial Intelligence. Permeating our world, AI has 
+[Table of Contents](https://github.com/mendentm/It115-GP-5/wiki/TOC)
 
