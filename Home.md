@@ -6,5 +6,3 @@ Here we will take you on a brief journey into the exciting topic of Artificial I
 
 [Table of Contents](https://github.com/mendentm/It115-GP-5/wiki/TOC)
 
-
-![](https://images.app.goo.gl/oJC8g1D1EfGFtBHT9)
