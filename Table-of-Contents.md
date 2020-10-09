@@ -8,4 +8,3 @@
 
 [AI in Entertainment](https://github.com/mendentm/It115-GP-5/wiki/Tim---AI-in-Entertainment)
 
-[Venus](https://github.com/mendentm/It115-GP-5/wiki/Venus)
