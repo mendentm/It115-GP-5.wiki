@@ -1,8 +1,8 @@
 # Table of Contents
 
-[History of AI](https://github.com/mendentm/It115-GP-5/wiki/The-History-of-AI-by-Bisrat-Eshetu)
+[The History of AI](https://github.com/mendentm/It115-GP-5/wiki/The-History-of-AI-by-Bisrat-Eshetu)
 
-[Future of AI](https://github.com/mendentm/It115-GP-5/wiki/The-Future-of-AI-by-Nicholas-Jimenez)
+[The Future of AI](https://github.com/mendentm/It115-GP-5/wiki/The-Future-of-AI-by-Nicholas-Jimenez)
 
 [Figures and Companies in AI](https://github.com/mendentm/It115-GP-5/wiki/Figures-and-Companies-in-AI-by-Thomas-Mendenhall)
 
